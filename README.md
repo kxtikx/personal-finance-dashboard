@@ -107,7 +107,10 @@ This project demonstrates:
 5. UI/UX design in Streamlit
 6. End-to-end product thinking (analysis → insights → report)
 
-Author
+Author:
+
 Krutika Vairal
+
 GitHub: https://github.com/kxtikx
+
 LinkedIn: www.linkedin.com/in/krutika-vairal-4386k
