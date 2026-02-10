@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+finance_report.pdf
+*.png
+.env
+venv/
